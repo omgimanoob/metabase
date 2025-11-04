@@ -104,7 +104,7 @@ export const createBrandingElement = (size: BrandingSize) => {
       vertical-align: middle;
       line-height: 1;
     `;
-    container.appendChild(brandingCopy);
+    // container.appendChild(brandingCopy);
   }
 
   const logoDataUrl = svgComponentToBase64(LogoComponent);
@@ -114,7 +114,7 @@ export const createBrandingElement = (size: BrandingSize) => {
   logo.width = LOGO_WIDTH;
   logo.height = LOGO_HEIGHT;
 
-  container.appendChild(logo);
+  // container.appendChild(logo);
 
   return container;
 };

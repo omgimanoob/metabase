@@ -13,6 +13,8 @@ export const LogoBadge = ({ dark }: { dark: boolean }) => {
     getHostAppUrlDomain(),
   )}`;
 
+  return <></>;
+
   return (
     <ExternalLink
       className={cx(EmbedFrameS.LogoBadge, LogoBadgeStyle.metabaseLink, {

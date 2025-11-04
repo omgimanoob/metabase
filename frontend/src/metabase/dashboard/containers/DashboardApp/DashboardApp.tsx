@@ -138,6 +138,7 @@ export const DashboardApp = ({
   return (
     <ErrorBoundary message={error}>
       <DashboardContextProvider
+        theme="night"
         dashboardId={dashboardId}
         parameterQueryParams={parameterQueryParams}
         autoScrollToDashcardId={autoScrollToDashcardId}

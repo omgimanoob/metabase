@@ -15,7 +15,7 @@ export function useGlobalTheme(theme: DisplayTheme | undefined) {
     const element = document.documentElement;
 
     const originalTheme = element?.getAttribute("data-metabase-theme");
-    element?.setAttribute("data-metabase-theme", theme);
+    element?.setAttribute("data-metabase-theme", "night");
 
     return () => {
       if (originalTheme == null) {

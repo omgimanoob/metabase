@@ -179,7 +179,7 @@ const DashboardContextProviderInner = ({
     setTheme,
   } = useDashboardTheme(initTheme);
 
-  const shouldRenderAsNightMode = Boolean(isNightMode && isFullscreen);
+  const shouldRenderAsNightMode = true;
 
   const handleError = useCallback(
     (error: unknown) => {
