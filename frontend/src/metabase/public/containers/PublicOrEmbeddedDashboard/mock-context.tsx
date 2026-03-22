@@ -87,7 +87,7 @@ export const MockDashboardContext = ({
   dashcardMenu = undefined,
   ...reduxProps
 }: PropsWithChildren<MockDashboardContextProps>) => {
-  const shouldRenderAsNightMode = Boolean(isNightMode && isFullscreen);
+  const shouldRenderAsNightMode = true;
 
   return (
     <ConnectedDashboardContextWithReduxProps
